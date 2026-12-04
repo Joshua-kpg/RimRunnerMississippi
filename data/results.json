@@ -1,6 +1,21 @@
 {
  "about": "RimRunnerMississippi 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
  "finals": {
+  "005ab41d-de21-493d-b95e-29c5ebf98a84": {
+   "awayMp": "36873950-4c1d-487c-ae95-1f5be0fbfc24",
+   "awayScore": 60,
+   "date": "2026-12-03",
+   "forfeit": false,
+   "gameId": "ms26-x128",
+   "gameType": "non-conference",
+   "homeMp": "c24e746b-8172-4ea1-b2cb-192526e0ad82",
+   "homeScore": 51,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "00ba2d38-4217-4246-9cc6-db0bc41639fd": {
    "awayMp": "931a825e-bc6e-4198-9ebe-c1665eda58b5",
    "awayScore": 24,
@@ -1163,12 +1178,12 @@
   },
   "135714fb-bae2-4528-b478-482c4dbbc63d": {
    "awayMp": "21fd3572-20c1-46c9-b527-66b11aecbb79",
-   "awayScore": 34,
+   "awayScore": 68,
    "date": "2026-12-03",
    "forfeit": false,
    "gameId": "ms26-0848",
    "homeMp": "55cd5a58-7855-4ec3-876a-fd5514990def",
-   "homeScore": 14,
+   "homeScore": 44,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -7802,6 +7817,19 @@
    "source": "scores-page",
    "state": "unlisted",
    "winner": "away"
+  },
+  "91fe6e7a-ab3f-45b0-8e78-7e1e5f8bc2a0": {
+   "awayMp": "32a83917-b842-4c18-a62e-d900fc3ce6a9",
+   "awayScore": 33,
+   "date": "2026-12-02",
+   "forfeit": false,
+   "gameId": "ms26-0832",
+   "homeMp": "3d55d280-afab-4813-ab9a-2295b2609a0e",
+   "homeScore": 36,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "92271e97-7aab-4c49-bc73-1140c58cbc30": {
    "awayMp": "49584c48-b4b3-4937-a71e-13687f06197d",
