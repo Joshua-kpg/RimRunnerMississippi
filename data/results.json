@@ -2275,6 +2275,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "1b47779e-36a8-4e0d-a64a-3d32fbc27430": {
+   "awayMp": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d",
+   "awayScore": 68,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "ms26-1220",
+   "homeMp": "58501dc5-1358-482f-ad2e-fcb8e0c18760",
+   "homeScore": 76,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "1b55940f-8d66-4af9-af49-a3b54cb3aeac": {
    "awayMp": "87d38fcc-50fc-4019-b6bc-83fd955d74ab",
    "awayScore": 28,
@@ -6101,6 +6114,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "4a2be0be-29dd-4249-99c4-c2eff73120f2": {
+   "awayMp": "da9b3509-706d-47cc-81e6-f6e96d12d5c6",
+   "awayScore": 77,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "ms26-1212",
+   "homeMp": "559f4f4d-158f-4788-8999-2d67e307549d",
+   "homeScore": 48,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "4a6e1b02-4dd4-4f95-b24e-53ace5d04926": {
    "awayMp": "7dbcebb6-f0e0-43a5-a4bd-d7d0951d28ff",
    "awayScore": 17,
@@ -6831,6 +6857,21 @@
    "gameType": "non-conference",
    "homeMp": "a2c099ff-b133-4a87-9015-1ebd7e3d5eb2",
    "homeScore": 35,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
+  "5479bc98-a224-4aaa-9806-684e4e89f057": {
+   "awayMp": "913c0f55-e06c-4bbd-9ba1-019bd2e1ced3",
+   "awayScore": 50,
+   "date": "2026-12-16",
+   "forfeit": false,
+   "gameId": "ms26-x232",
+   "gameType": "non-conference",
+   "homeMp": "3aeb919e-1797-48b0-a19c-f8a1825fa814",
+   "homeScore": 38,
    "neutral": false,
    "source": "scores-page",
    "state": "applied",
@@ -8525,6 +8566,21 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "home"
+  },
+  "68123995-222f-459c-aa0c-a4963ae2227c": {
+   "awayMp": "32a83917-b842-4c18-a62e-d900fc3ce6a9",
+   "awayScore": 48,
+   "date": "2026-12-16",
+   "forfeit": false,
+   "gameId": "ms26-x233",
+   "gameType": "non-conference",
+   "homeMp": "8fd46586-092c-4ac0-9b00-a94e54de00bc",
+   "homeScore": 39,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
   },
   "681908d3-4e98-40e0-8774-0777c41b1e55": {
    "awayMp": "521f847f-a574-4f70-9db8-38c6e8cb38ef",
