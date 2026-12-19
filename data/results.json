@@ -1234,6 +1234,21 @@
    "state": "applied",
    "winner": "away"
   },
+  "0d8a7e9e-1eaf-40e3-a057-120937988b53": {
+   "awayMp": "ac2d6c13-d508-4259-993b-a30c7a29595c",
+   "awayScore": 43,
+   "date": "2026-12-19",
+   "forfeit": false,
+   "gameId": "ms26-x254",
+   "gameType": "tournament",
+   "homeMp": "de951ca1-00fc-485d-a0cc-8f3cb7047e51",
+   "homeScore": 40,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "0d92c3a4-4212-4877-9c05-e444c26cb2f0": {
    "awayMp": "9897eb03-3801-4435-a41b-e178083f1b3e",
    "awayScore": 47,
@@ -7023,6 +7038,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "5147fecb-1385-4399-9998-d201b21b2706": {
+   "awayMp": "32dbe711-aa44-44c2-b44f-403cac9c46d8",
+   "awayScore": 63,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "gameId": "ms26-1364",
+   "homeMp": "5587cdcd-824f-4ddd-a744-540eed15242a",
+   "homeScore": 44,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "5173669c-64f3-497e-906d-03909bd7107d": {
    "awayMp": "0b51a1d4-02f2-4783-8e52-e5d87e92c957",
    "awayScore": 68,
@@ -12199,6 +12227,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "890bb139-c070-49cd-b982-883766333ce7": {
+   "awayMp": "3f65740f-066b-46ea-8caf-b18300d12ca4",
+   "awayScore": 39,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "gameId": "ms26-1401",
+   "homeMp": "a5f0fb6e-9c40-4aa8-82b0-b4ce95b8fdc2",
+   "homeScore": 66,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "8915e9a4-edc1-4608-a2d1-c48804876c98": {
    "awayMp": "09c9a1a4-14b9-43d4-88c9-2a99f593cd00",
    "awayScore": 64,
@@ -12506,6 +12547,18 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "8d84ff45-4dba-4339-a80f-8d4de35a5b15": {
+   "awayMp": "2b0b3238-535a-488b-9782-48bb631e9f59",
+   "awayScore": 54,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "homeMp": "22dc531a-7395-45f9-9627-58e4d05bf5dc",
+   "homeScore": 88,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
   },
   "8d9fb67a-9bd3-4367-8872-7b0a742bd099": {
    "awayMp": "4e90b532-946d-4da7-9861-91314599e32b",
@@ -14167,6 +14220,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "a305a721-dfa0-440f-8ff6-3cecb70c83e7": {
+   "awayMp": "e63fc638-92e0-46ff-bc3e-52189c495c09",
+   "awayScore": 34,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "gameId": "ms26-1405",
+   "homeMp": "57ad23e3-57fa-43e0-ac52-4fa10f2a0cf0",
+   "homeScore": 36,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "a3680522-bee3-4a70-b892-0b06d34c5c80": {
    "awayMp": "9b108055-1cb7-458f-95f6-8b55b2841a0b",
@@ -16611,6 +16677,21 @@
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
+   "winner": "away"
+  },
+  "c0e85649-f11e-4a6c-b0ff-9b4981b4ee35": {
+   "awayMp": "7c1d9c53-f907-42da-bd64-502a02b66609",
+   "awayScore": 56,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "gameId": "ms26-x252",
+   "gameType": "non-conference",
+   "homeMp": "cad74abe-f827-475b-b8db-76ed46a8fe01",
+   "homeScore": 47,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
    "winner": "away"
   },
   "c0f961cf-f24f-4225-bd4c-d6b5c041b9f0": {
@@ -20269,6 +20350,21 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "home"
+  },
+  "ea4df221-9e3e-4ba0-afc9-f41277e83664": {
+   "awayMp": "be281e33-b325-446c-a968-138f6db8573c",
+   "awayScore": 56,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "gameId": "ms26-x253",
+   "gameType": "tournament",
+   "homeMp": "a2c67521-b419-4dfb-9aad-c304f305549b",
+   "homeScore": 40,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
   },
   "ea611ec8-543b-4939-8da8-0eab68f6f97c": {
    "awayMp": "5dd15068-2c2d-4ee3-ba37-1bb6afa62fdc",
