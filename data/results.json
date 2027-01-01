@@ -14752,6 +14752,19 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "8b763f84-e67b-4450-88cc-a0d74beae969": {
+   "awayMp": "24b01efd-e6d9-4b85-ba4b-031767039ba0",
+   "awayScore": 44,
+   "date": "2026-12-30",
+   "forfeit": false,
+   "gameId": "ms26-m030",
+   "homeMp": "a2693e3e-f8f3-41eb-a3d0-e1405226adf8",
+   "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "8b7cd149-9d70-4de4-8bf6-dc47ef980043": {
    "awayMp": "2ac37603-584e-4f8e-99e5-56fd27e6ddd1",
    "awayScore": 37,
@@ -16806,6 +16819,21 @@
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
+   "winner": "home"
+  },
+  "a308a83f-412c-4291-9898-0db9f5f69d2e": {
+   "awayMp": "bd637b55-96a9-4c46-9f90-a1b9601f1e5d",
+   "awayScore": 39,
+   "date": "2026-12-30",
+   "forfeit": false,
+   "gameId": "ms26-x405",
+   "gameType": "tournament",
+   "homeMp": "1f1b2a45-1e58-4578-818a-fed3a68ddb49",
+   "homeScore": 73,
+   "neutral": true,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
    "winner": "home"
   },
   "a3680522-bee3-4a70-b892-0b06d34c5c80": {
@@ -22530,6 +22558,18 @@
    "state": "applied",
    "winner": "home"
   },
+  "db0f50e7-dfba-4c63-b2d4-3ebf594d40ae": {
+   "awayMp": "f0703bac-e5f1-4cba-ae0b-9f9fcfcf9bd1",
+   "awayScore": 61,
+   "date": "2026-12-31",
+   "forfeit": false,
+   "homeMp": "c3364e4f-a785-47dd-b2d1-69ed86823aa0",
+   "homeScore": 55,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
   "db154068-e15e-4e1e-8dc0-025682ff5d23": {
    "awayMp": "95f1dc4a-39de-40e6-b1ca-01a93e55eddc",
    "awayScore": 32,
@@ -25017,6 +25057,18 @@
    "state": "applied",
    "verified": true,
    "winner": "away"
+  },
+  "f37d4016-3ee4-4c7f-81b2-034aec291b16": {
+   "awayMp": "cb4ec5d8-cbd6-4a7a-9340-7ccd567e036b",
+   "awayScore": 50,
+   "date": "2026-12-30",
+   "forfeit": false,
+   "homeMp": "c3364e4f-a785-47dd-b2d1-69ed86823aa0",
+   "homeScore": 53,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
   },
   "f3940c73-0854-4d6f-90c9-0f31a6bb1b76": {
    "awayMp": "f96b0f33-aa46-4b6f-b24b-0c089d0a934e",
